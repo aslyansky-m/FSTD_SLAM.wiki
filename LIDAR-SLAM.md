@@ -1,7 +1,7 @@
-#Algorithm 
+# Algorithm 
 - add documentation
 
-#Source and Tutorials:
+# Source and Tutorials:
 Ground removal:
 - [lab 30](https://github.com/cse481wi18/cse481wi18/wiki/Lab-30%3A-Introduction-to-point-cloud-processing)
 - [lab 31](https://github.com/cse481wi18/cse481wi18/wiki/Lab-31%3A-Planar-segmentation)
