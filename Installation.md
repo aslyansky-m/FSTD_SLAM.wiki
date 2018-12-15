@@ -32,6 +32,7 @@ Rviz IMU plugin:
 ``` sh
 sudo apt-get install ros-kinetic-rviz-imu-plugin
 ```
+Install [ZED SDK](https://www.stereolabs.com/developers/release/)
 Get the package from Github and put it in your catkin src folder
 ``` sh
 cd ~/catkin_ws/src
