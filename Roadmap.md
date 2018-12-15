@@ -1,4 +1,9 @@
 ## System
+- define ROS node topology
+- add documentation 
+- start working on Gazebo end-to-end simulator
+
+## Hardware
 - ~~camera~~
 - ~~LIDAR~~
 - ~~Nvidia Jetson setup~~
