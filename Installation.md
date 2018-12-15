@@ -3,9 +3,9 @@ We will work under Ubuntu 16.04 and [ROS](http://wiki.ros.org/) Kinetic
 - Jetson or Drive Firmware
 TODO: add
 
-- ROS/ [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
-  Follow the instructions in [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu).
-  Add catkin workspace:
+- ROS/ [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
+  Follow the instructions in [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
+  Add catkin workspace:  
 ``` sh
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/
