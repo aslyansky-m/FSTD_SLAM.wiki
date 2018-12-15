@@ -1,5 +1,5 @@
 Welcome to the FSTD_SLAM wiki!
 
 # Contents
-## [Installation](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Installation)
-## [Roadmap](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Roadmap)
+- [Installation](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Installation)
+- [Roadmap](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Roadmap)
