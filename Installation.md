@@ -5,6 +5,8 @@ TODO: add
 
 - ROS/ [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
   Follow the instructions in [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
+  Note, you'll need _Desktop-Full Install_  
+  
   Add catkin workspace:  
 ``` sh
 mkdir -p ~/catkin_ws/src
