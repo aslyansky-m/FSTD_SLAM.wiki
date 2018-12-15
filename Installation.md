@@ -17,7 +17,7 @@ source devel/setup.bash
 ``` sh
 sudo apt-get install ros-kinetic-velodyne
 cd ~/catkin_ws/src/ && git clone https://github.com/ros-drivers/velodyne.git
-cd ~/catkin_ws && rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
+cd ~/catkin_ws/ && rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
 cd ~/catkin_ws/ && catkin_make
 ```
 Also, see [VLP16 tutorial](http://http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16)
