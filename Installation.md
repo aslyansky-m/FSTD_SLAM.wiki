@@ -36,7 +36,7 @@ sudo apt-get install ros-kinetic-rviz-imu-plugin
 ```
 You'll need [CUDA 10.0 for Ubuntu](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=deblocal) for the next step  
 - will work on PC only if Nvidia GPU is available
-- not relevant for Jetson
+- not relevant for Jetson  
 Install [ZED SDK](https://www.stereolabs.com/developers/release/)  
 Get the package from Github and put it in your catkin src folder
 ``` sh
