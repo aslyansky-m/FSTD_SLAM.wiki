@@ -5,6 +5,13 @@ TODO: add
 
 - ROS/ [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) 
 Follow the instructions in [Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) 
+Add catkin workspace:
+``` sh
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
+catkin_make
+source devel/setup.bash
+```
 
 - ROS/ [velodyne](http://http://wiki.ros.org/velodyne)
 ``` sh
@@ -27,9 +34,9 @@ sudo apt-get install ros-kinetic-rviz-imu-plugin
 ```
 Get the package from Github and put it in your catkin src folder
 ``` sh
-cd ~/catkin/src
+cd ~/catkin_ws/src
 git clone https://github.com/stereolabs/zed-ros-wrapper
-cd ~/catkin
+cd ~/catkin_ws
 catkin_make zed-ros-wrapper
 source ./devel/setup.bash
 ```
