@@ -1,0 +1,38 @@
+# Camera
+`
+# http://wiki.ros.org/zed-ros-wrapper
+cd ~/catkin_ws && source devel/setup.bash
+roslaunch zed_wrapper zed.launch
+
+# rosrun rviz rviz
+# add->topic->...
+`
+
+# LIDAR
+
+`
+# http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16
+
+# sudo ifconfig eth0 192.168.3.100
+# sudo route add 192.168.1.201 eth0
+## check browser http://192.168.1.201
+
+roslaunch velodyne_pointcloud VLP16_points.launch
+
+# rosnode list
+# rostopic echo /velodyne_points
+# rosrun rviz rviz -f velodyne
+`
+
+# Data Recording
+`
+cd /media/ubuntu/820cfa8a-d58d-455e-95f3-adc1cae78420/ros_capture
+
+# chmod -R 755 ... ?
+
+rosbag record zed/right/image_rect_color/compressed zed/left/image_rect_color/compressed zed/odom zed/pose /velodyne_points --duration=2m
+
+
+rosbag record zed/right/image_raw_color/compressed zed/left/image_raw_color/compressed zed/odom zed/pose /velodyne_points --duration=2m
+
+`
