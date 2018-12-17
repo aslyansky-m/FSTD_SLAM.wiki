@@ -21,8 +21,9 @@
 - add to the main system
 
 ## LIDAR SLAM
-- test the data: [1](https://www.dropbox.com/s/7x75ks6vo2npfv3/AMZ_driverless_2017_dataset.bag.tar.gz?dl=0), [2](https://github.com/eufsa/datasets)
+- ~~test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)~~
 - control LIDAR speed and FOV from ROS
+  - see [here](http://wiki.ros.org/velodyne_driver)
 - ground removal
 - cone segmentation and clustering
 - add nodes to ROS
