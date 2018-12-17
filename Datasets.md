@@ -1,6 +1,6 @@
 # Stereo + IMU
 
-- **SERVO ** 
+- **SERVO** 
 [link](https://github.com/grafue/SERVO/tree/master/Examples/ROS)  
 
 # Stereo + IMU + LIDAR  
