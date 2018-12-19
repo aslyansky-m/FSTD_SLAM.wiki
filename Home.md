@@ -1,4 +1,4 @@
-Welcome to the FSTD_SLAM wiki!
+Welcome to the **FSTD_SLAM** wiki!
 
 # Contents
 - [Installation](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Installation)
