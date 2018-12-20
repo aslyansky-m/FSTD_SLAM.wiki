@@ -39,7 +39,7 @@ rosbag record zed/right/image_raw_color/compressed zed/left/image_raw_color/comp
 # Wi-Fi
 ``` sh
 # connect to FORMULA1 password:Formula20
-'sh nividia@192.168.2.10 -X -C'
+ssh nvidia@192.168.2.10 -X -C'
 yes
 to turn off:'sudo poweroff'
 # can unplug when there is one light
