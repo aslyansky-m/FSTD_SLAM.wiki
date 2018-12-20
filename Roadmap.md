@@ -25,7 +25,7 @@
 - ~~add node to ROS~~  
 - control LIDAR speed from ROS
   - see [here](http://wiki.ros.org/velodyne_driver)
-- filter LIDAR FOV and distance  
+- filter LIDAR by FOV and distance  
   - see [here](http://wiki.ros.org/velodyne_pointcloud)
 - ground removal
 - cone segmentation and clustering
