@@ -22,10 +22,12 @@
 
 ## LIDAR SLAM
 - ~~test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)~~
-- control LIDAR speed and FOV from ROS
+- ~~add node to ROS~~  
+- control LIDAR speed from ROS
   - see [here](http://wiki.ros.org/velodyne_driver)
+- filter LIDAR FOV and distance  
+  - see [here](http://wiki.ros.org/velodyne_pointcloud)
 - ground removal
 - cone segmentation and clustering
-- add nodes to ROS
 - cone tracking (?)
 - fusion with camera
