@@ -35,3 +35,12 @@ rosbag record zed/right/image_rect_color/compressed zed/left/image_rect_color/co
 
 rosbag record zed/right/image_raw_color/compressed zed/left/image_raw_color/compressed zed/odom zed/pose /velodyne_points --duration=2m
 ```
+
+# Wi-Fi
+``` sh
+# connect to FORMULA1 password:Formula20
+'sh nividia@192.168.2.10 -X -C'
+yes
+to turn off:'sudo poweroff'
+# can unplug when there is one light
+```
