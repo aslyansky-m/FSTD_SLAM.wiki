@@ -8,7 +8,8 @@
 - ~~LIDAR~~
 - ~~Nvidia Jetson setup~~
 - ~~capture with rosbag~~
-- install and run on the car
+- ~~install and run on the car~~
+- capture real content  
 - Nvidia Drive setup
 - install and run on the car
 - TODO: update regarding the electric car
