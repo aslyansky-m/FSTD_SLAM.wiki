@@ -1,0 +1,5 @@
+- [VSLAM](https://github.com/grafue/SERVO) with [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
+- LIDAR [data](https://www.dropbox.com/s/7x75ks6vo2npfv3/AMZ_driverless_2017_dataset.bag.tar.gz?dl=0) and more [data](https://github.com/eufsa/datasets)
+- [ROS simulator (gazebo)](https://github.com/eufsa/eufs_sim)
+- [MPCC](https://github.com/alexliniger/MPCC)
+- [ROS System skeleton](https://github.com/AMZ-Driverless/fsd_skeleton)
