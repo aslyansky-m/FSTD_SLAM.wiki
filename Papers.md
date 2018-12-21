@@ -1,0 +1,6 @@
+- Talks: [1](https://youtu.be/lneQskNqhFQ), [2](https://youtu.be/26s4LH97kQE), [3](https://youtu.be/QCoBw-B_Z_4), [4](https://vimeo.com/236115599)
+- [Design of an Autonomous Racecar: Perception, State Estimation and System Integration](https://arxiv.org/pdf/1804.03252.pdf)
+- [Redundant Perception and State Estimation for Reliable Autonomous Racing](https://arxiv.org/pdf/1809.10099.pdf)
+- [Learning a CNN-based End-to-End Controller for a Formula Racecar](https://arxiv.org/pdf/1708.02215.pdf)
+- [Path following control for autonomous formula racecar: Autonomous formula student competition](https://ieeexplore.ieee.org/document/7995972)
+- [Design of an Autonomous Race Car for the Formula Student Driverless (FSD)](https://info.tuwien.ac.at/mbader/publications/downloads/zeilinger2017.pdf)
