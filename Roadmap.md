@@ -27,9 +27,10 @@ Currently working on **bold**
 ## LIDAR SLAM
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
 - [x] add node to ROS 
-- [ ] **ground removal**
-- [ ] **cone segmentation and clustering**
-- [ ] cone tracking (?)
+- [X] ground removal
+- [X] cone segmentation and clustering
+- [ ] **cone tracking**
+- [ ] **LIDAR landmark based SLAM**
 - [ ] control LIDAR speed from ROS, see [here](http://wiki.ros.org/velodyne_driver)
 - [ ] filter LIDAR by FOV and distance, search for ring information, see [here](http://wiki.ros.org/velodyne_pointcloud)
 - [ ] LIDAR-camera calibration, see [here](http://wiki.ros.org/lidar_camera_calibration)
