@@ -35,3 +35,9 @@ Currently working on **bold**
 - [ ] filter LIDAR by FOV and distance, search for ring information, see [here](http://wiki.ros.org/velodyne_pointcloud)
 - [ ] LIDAR-camera calibration, see [here](http://wiki.ros.org/lidar_camera_calibration)
 - [ ] fusion with camera
+
+## Model Predictive Control
+- [ ] explore different options:
+  - [MPCC](https://github.com/alexliniger/MPCC) Model Predictive Contouring Controller (MPCC) for Autonomous Racing
+  - [MPPI](https://github.com/AutoRally/autorally/wiki/Model-Predictive-Path-Integral-Controller-(MPPI)) Model Predictive Path Integral Controller (MPPI)
+- [ ] start working on simulator
