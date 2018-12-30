@@ -18,6 +18,8 @@ Currently working on **bold**
 - [ ] TODO: update regarding the electric car
 
 ## Visual SLAM
+- [x] test [orbslam_dwo](https://github.com/JzHuai0108/ORB_SLAM)
+  - discarded since no RT branch available, also slow
 - [ ] **test [SERVO](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)**
 - [ ] add to the main ROS system
 - [ ] test cone detection
