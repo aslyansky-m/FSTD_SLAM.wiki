@@ -22,7 +22,7 @@ Currently working on **bold**
   - discarded since no RT branch available, also slow
 - [ ] **test [SERVO](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)**
   - [x] compile
-  - [ ] test ros node on provided data
+  - [ ] **test ros node on provided data**
   - [ ] integrate and test on our data
 - [ ] add to the main ROS system
 - [ ] test cone detection
