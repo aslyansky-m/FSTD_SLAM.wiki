@@ -13,7 +13,9 @@ Currently working on **bold**
 - [x] install and run on the car
 - [x] capture demo content 
 - [ ] **capture real content**
-- [ ] Nvidia Drive setup
+- [X] ~~Nvidia Drive PX2 setup~~ 
+- [X] after meeting with Nvidia decided to use Jetson AGX Xavier
+- [ ] Nvidia Jetson Xavier setup
 - [ ] install and run on the car
 - [ ] TODO: update regarding the electric car
 
