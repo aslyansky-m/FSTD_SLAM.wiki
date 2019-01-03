@@ -20,9 +20,13 @@ Currently working on **bold**
 - [ ] TODO: update regarding the electric car
 
 ## Visual SLAM
+- [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
+  - discarded as not robust enough
 - [x] test [orbslam_dwo](https://github.com/JzHuai0108/ORB_SLAM)
-  - discarded since no RT branch available, also slow
-- [ ] **test [SERVO](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)**
+  - discarded since no RT branch available, also slower that original orbslam
+- [x] test [rovio](https://github.com/ethz-asl/rovio)
+  - works OK on servo data
+- [ ] **test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)**
   - [x] compile
   - [ ] **test ROS node on provided data**
   - [ ] integrate and test on our data
