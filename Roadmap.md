@@ -3,7 +3,15 @@ Currently working on **bold**
 ## System
 - [ ] define ROS node topology
 - [ ] add documentation 
-- [ ] start working on Gazebo end-to-end simulator
+
+## Simulator 
+- [ ] [eufs_sim](https://github.com/eufsa/eufs_sim) - gazebo simulator
+  - [x] compiled
+  - [ ] bugfix - no car
+- [ ] [AirSim](https://github.com/FSTDriverless/AirSim) - Microsoft's framework
+  - [ ] add lidar, see [here](https://github.com/Microsoft/AirSim/blob/master/docs/lidar.md)
+  - [ ] add IMU, see [here](https://github.com/Microsoft/AirSim/tree/master/AirLib/include/sensors/imu)
+  - [ ] integrate with ROS, see [here](https://github.com/Microsoft/AirSim/blob/master/docs/ros.md)
 
 ## Hardware
 - [x] camera
@@ -18,6 +26,7 @@ Currently working on **bold**
 - [ ] Nvidia Jetson Xavier setup
 - [ ] install and run on the car
 - [ ] TODO: update regarding the electric car
+
 
 ## Visual SLAM
 - [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
@@ -38,7 +47,6 @@ Currently working on **bold**
 - [ ] add to the main system
 - [ ] performance optimization
   - [ ] integrate with [orbslam2-gpu](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
-
 
 ## LIDAR SLAM
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
