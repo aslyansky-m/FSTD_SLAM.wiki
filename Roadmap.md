@@ -28,12 +28,16 @@ Currently working on **bold**
   - works OK on servo data
 - [ ] **test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)**
   - [x] compile
-  - [ ] **test ROS node on provided data**
-  - [ ] integrate and test on our data
+  - [x] test ROS node on provided data - works fine
+  - [ ] integrate to the main system
+  - [ ] test on our data
 - [ ] add to the main ROS system
 - [ ] test cone detection
 - [ ] integrate cone detection
 - [ ] add to the main system
+- [ ] performance optimization
+  - [ ] integrate with [orbslam2-gpu](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
+
 
 ## LIDAR SLAM
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
