@@ -50,7 +50,8 @@ Currently working on **bold**
   - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
   - [ ] [cartographer](https://github.com/googlecartographer/cartographer)
   - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
-- [ ] **cone tracking**
+- [ ] cone tracking
+  - probably redundant 
 - [ ] **LIDAR landmark based SLAM**
 - [ ] control LIDAR speed from ROS, see [here](http://wiki.ros.org/velodyne_driver)
 - [ ] filter LIDAR by FOV and distance, search for ring information, see [here](http://wiki.ros.org/velodyne_pointcloud)
