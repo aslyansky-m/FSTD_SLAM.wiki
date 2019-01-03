@@ -26,10 +26,11 @@ Currently working on **bold**
   - discarded since no RT branch available, also slower that original orbslam
 - [x] test [rovio](https://github.com/ethz-asl/rovio)
   - works OK on servo data
-- [ ] **test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)**
+- [x] test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
   - [x] compile
   - [x] test ROS node on provided data - works fine
-  - [ ] integrate to the main system
+- [ ] **continue working with servo**
+  - [ ] **integrate to the main system**
   - [ ] test on our data
 - [ ] add to the main ROS system
 - [ ] test cone detection
