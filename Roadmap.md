@@ -45,6 +45,11 @@ Currently working on **bold**
 - [x] add node to ROS 
 - [X] ground removal
 - [X] cone segmentation and clustering
+- [ ] **test off the shelf LIDAR SLAM solutions**
+  - [x] [loam_velodyne](https://github.com/laboshinl/loam_velodyne) - not good enough for tracking cones
+  - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
+  - [ ] [cartographer](https://github.com/googlecartographer/cartographer)
+  - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
 - [ ] **cone tracking**
 - [ ] **LIDAR landmark based SLAM**
 - [ ] control LIDAR speed from ROS, see [here](http://wiki.ros.org/velodyne_driver)
