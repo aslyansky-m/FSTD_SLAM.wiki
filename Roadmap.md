@@ -63,7 +63,9 @@ Currently working on **bold**
 - [ ] **LIDAR landmark based SLAM**
 - [ ] control LIDAR speed from ROS, see [here](http://wiki.ros.org/velodyne_driver)
 - [ ] filter LIDAR by FOV and distance, search for ring information, see [here](http://wiki.ros.org/velodyne_pointcloud)
-- [ ] LIDAR-camera calibration, see [here](http://wiki.ros.org/lidar_camera_calibration)
+- [ ] **LIDAR-camera calibration**
+  - [x]  [lidar_camera_calibration](http://wiki.ros.org/lidar_camera_calibration) doesn't compile, todo: debug
+  - [ ] try [this](https://github.com/agarwa65/lidar_camera_calibration)
 - [ ] fusion with camera
 
 ## Model Predictive Control
