@@ -1,5 +1,54 @@
 Currently working on **bold**
 
+----
+# Current Focus
+
+## Visual Cone Detection
+ - [ ] setup [AirSim](https://github.com/FSTDriverless/AirSim)
+ - [ ] add cones position information
+ - [ ] dataset generation pipeline
+ - [ ] augmentation
+   - [ ] noise 
+   - [ ] low light
+   - [ ] weather
+ - [ ] generate dataset
+ - [ ] train [YOLOv3-tiny](https://github.com/ultralytics/yolov3)
+   - see [here](https://github.com/jacksonxliu/YOLOv3-tiny-custom-object-detection)
+ - [ ] test inference
+ - [ ] test inference performance on Xavier
+ - [ ] annotate real data
+ - [ ] retrain the network
+
+## Visual SLAM Exploration
+- [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
+  - discarded as not robust enough
+- [x] test [orbslam_dwo](https://github.com/JzHuai0108/ORB_SLAM)
+  - discarded since no RT branch available, also slower than original orbslam
+- [x] test [rovio](https://github.com/ethz-asl/rovio)
+  - works OK on servo data
+- [x] test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
+  - [x] fix bugs
+  - [x] compile
+  - [x] test ROS node on provided data - works fine
+
+## Visual SLAM System
+- [ ] **continue working with servo**
+- [ ] integrate with the main system
+- [ ] calibrate our cameras and IMU
+- [ ] test on our data
+- [ ] performance optimization
+  - [ ] integrate with [orbslam2-gpu](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
+  - [ ] add [binary vocabulary](https://github.com/raulmur/ORB_SLAM2/pull/21)
+  - [ ] remove Pangolin GUI
+- [ ] publish points and poses to ROS
+- [ ] test cone detection
+- [ ] implement cone detector and descriptor
+- [ ] implement data fusion in orbslam
+- [ ] test the results
+
+----
+# Additional
+
 ## System
 - [ ] define ROS node topology
 - [ ] add documentation 
@@ -28,31 +77,6 @@ Currently working on **bold**
 - [ ] install and run on the car
 - [ ] TODO: update regarding the electric car
 
-
-## Visual SLAM
-- [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
-  - discarded as not robust enough
-- [x] test [orbslam_dwo](https://github.com/JzHuai0108/ORB_SLAM)
-  - discarded since no RT branch available, also slower than original orbslam
-- [x] test [rovio](https://github.com/ethz-asl/rovio)
-  - works OK on servo data
-- [x] test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
-  - [x] fix bugs
-  - [x] compile
-  - [x] test ROS node on provided data - works fine
-- [ ] **continue working with servo**
-  - [ ] **integrate to the main system**
-  - [ ] test on our data
-- [ ] add to the main ROS system
-- [ ] test cone detection
-- [ ] integrate cone detection
-- [ ] add to the main system
-- [ ] performance optimization
-  - [ ] integrate with [orbslam2-gpu](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
-  - [ ] add [binary vocabulary](https://github.com/raulmur/ORB_SLAM2/pull/21)
-  - [ ] remove Pangolin GUI
-- [ ] publish points and poses to ROS
-
 ## LIDAR SLAM
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
 - [x] add node to ROS 
@@ -80,3 +104,4 @@ Currently working on **bold**
   - [MPCC](https://github.com/alexliniger/MPCC) Model Predictive Contouring Controller (MPCC) for Autonomous Racing
   - [MPPI](https://github.com/AutoRally/autorally/wiki/Model-Predictive-Path-Integral-Controller-(MPPI)) Model Predictive Path Integral Controller (MPPI)
 - [ ] start working on simulator
+
