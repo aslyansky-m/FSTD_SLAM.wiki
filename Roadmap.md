@@ -9,6 +9,7 @@ Currently working on **bold**
   - [x] compiled
   - [ ] bugfix - no car
 - [ ] [AirSim](https://github.com/FSTDriverless/AirSim) - Microsoft's framework
+  - [ ] test on linux
   - [ ] add lidar, see [here](https://github.com/Microsoft/AirSim/blob/master/docs/lidar.md)
   - [ ] add IMU, see [here](https://github.com/Microsoft/AirSim/tree/master/AirLib/include/sensors/imu)
   - [ ] integrate with ROS, see [here](https://github.com/Microsoft/AirSim/blob/master/docs/ros.md)
@@ -32,7 +33,7 @@ Currently working on **bold**
 - [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
   - discarded as not robust enough
 - [x] test [orbslam_dwo](https://github.com/JzHuai0108/ORB_SLAM)
-  - discarded since no RT branch available, also slower that original orbslam
+  - discarded since no RT branch available, also slower than original orbslam
 - [x] test [rovio](https://github.com/ethz-asl/rovio)
   - works OK on servo data
 - [x] test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
