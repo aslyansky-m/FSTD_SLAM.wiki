@@ -103,7 +103,7 @@ Currently working on **bold**
 - [ ] color from camera
 
 ## LIDAR SLAM Exploration
-- [x] **test off the shelf LIDAR SLAM solutions**
+- [x] test off the shelf LIDAR SLAM solutions
   - [x] [loam_velodyne](https://github.com/laboshinl/loam_velodyne) - not good enough for tracking cones
   - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
   - [x] [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) - worse than loam_velodyne
@@ -114,7 +114,7 @@ Currently working on **bold**
   - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping) - similar to gmapping
 - [x] conclusion: general-purpose LIDAR SLAM is not good enough
 
-## LIDAR Landmark Based SLAM
+## **LIDAR Landmark Based SLAM**
   - [ ] explore directions
   - [ ] Kalman Filter vs Graph Optimization
   - [ ] [g2o](https://github.com/RainerKuemmerle/g2o) vs [gtsam](https://bitbucket.org/gtborg/gtsam)
