@@ -108,7 +108,7 @@ Currently working on **bold**
   - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
   - [x] [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) - worse than loam_velodyne
   - [x] [cartographer](https://github.com/googlecartographer/cartographer) - compiled, looks promising, but integration is difficult
-  - next will unlikely work:
+- [ ] next will unlikely work
   - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
   - [ ] [gmapping](http://wiki.ros.org/gmapping)
   - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping) - similar to gmapping
