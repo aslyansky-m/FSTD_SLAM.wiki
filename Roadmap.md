@@ -110,6 +110,7 @@ Currently working on **bold**
   - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
   - [ ] [gmapping](http://wiki.ros.org/gmapping)
   - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping)
+  - [ ] [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) - looks promising, check it
 - [ ] LIDAR landmark based SLAM
   - [ ] explore directions
 
