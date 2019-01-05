@@ -61,6 +61,8 @@ Currently working on **bold**
   - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
   - [ ] [cartographer](https://github.com/googlecartographer/cartographer)
   - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
+  - [ ] [gmapping](http://wiki.ros.org/gmapping)
+  - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping)
 - [ ] cone tracking
   - probably redundant 
 - [ ] **LIDAR landmark based SLAM**
