@@ -76,6 +76,8 @@ Currently working on **bold**
 - [ ] Nvidia Jetson Xavier setup
 - [ ] install and run on the car
 - [ ] TODO: update regarding the electric car
+  - [ ] sensors
+  - [ ] control
 
 ## LIDAR SLAM
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
