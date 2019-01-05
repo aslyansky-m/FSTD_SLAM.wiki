@@ -19,6 +19,7 @@ Currently working on **bold**
 - [ ] annotate real data
 - [ ] retrain the network
 - [ ] test in real-world
+- [ ] add sub-pixel refinement
 
 ## Visual SLAM Exploration
 - [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
