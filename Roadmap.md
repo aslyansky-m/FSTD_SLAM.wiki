@@ -74,9 +74,14 @@ Currently working on **bold**
 - [x] capture with rosbag
 - [x] install and run on the car
 - [x] capture demo content 
-- [ ] **capture real content**
+- [x] capture real content
 - [X] ~~Nvidia Drive PX2 setup~~ 
 - [X] after meeting with Nvidia decided to use Jetson AGX Xavier
+- [ ] improve capture
+  - [ ] debug ZED low fps
+  - [ ] find good IMU
+- [ ] automate capture - launch files
+- [ ] capture new content
 - [ ] Nvidia Jetson Xavier setup
 - [ ] install and run on the car
 - [ ] TODO: update regarding the electric car
