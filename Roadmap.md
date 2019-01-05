@@ -5,7 +5,7 @@ Currently working on **bold**
 
 ## Visual Cone Detection
 - [ ] setup [AirSim](https://github.com/FSTDriverless/AirSim)
-- [ ] add cones position information
+- [ ] add cone position information
 - [ ] dataset generation pipeline
 - [ ] augmentation
   - [ ] noise 
