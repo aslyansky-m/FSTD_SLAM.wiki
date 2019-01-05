@@ -103,17 +103,17 @@ Currently working on **bold**
 - [ ] color from camera
 
 ## LIDAR SLAM
-- [ ] **test off the shelf LIDAR SLAM solutions**
+- [x] **test off the shelf LIDAR SLAM solutions**
   - [x] [loam_velodyne](https://github.com/laboshinl/loam_velodyne) - not good enough for tracking cones
   - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
+  - [x] [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) - worse than loam_velodyne
   - [ ] [cartographer](https://github.com/googlecartographer/cartographer)
   - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
   - [ ] [gmapping](http://wiki.ros.org/gmapping)
-  - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping)
-  - [ ] [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) - looks promising, check it
+  - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping) - similar to gmapping
+- [x] conclusion: general-purpose LIDAR SLAM is not good enough
 - [ ] LIDAR landmark based SLAM
   - [ ] explore directions
-
 
 ## Model Predictive Control
 - [ ] explore different options:
