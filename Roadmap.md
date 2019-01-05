@@ -36,6 +36,7 @@ Currently working on **bold**
 - [x] test [rovio](https://github.com/ethz-asl/rovio)
   - works OK on servo data
 - [x] test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
+  - [x] fix bugs
   - [x] compile
   - [x] test ROS node on provided data - works fine
 - [ ] **continue working with servo**
@@ -48,7 +49,7 @@ Currently working on **bold**
 - [ ] performance optimization
   - [ ] integrate with [orbslam2-gpu](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
   - [ ] add [binary vocabulary](https://github.com/raulmur/ORB_SLAM2/pull/21)
-  - [ ] remove GUI
+  - [ ] remove Pangolin GUI
 - [ ] publish points and poses to ROS
 
 ## LIDAR SLAM
