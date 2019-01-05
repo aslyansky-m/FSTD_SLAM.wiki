@@ -29,7 +29,7 @@ Currently working on **bold**
 - [x] test [rovio](https://github.com/ethz-asl/rovio)
   - works OK on servo data
 - [x] test [servo](https://github.com/grafue/SERVO/) on provided [data](https://github.com/grafue/SERVO/tree/master/Examples/ROS)
-  - [x] fix bugs
+  - [x] bugfixes - doesn't compile
   - [x] compile
   - [x] test ROS node on provided data - works fine
 
@@ -46,7 +46,7 @@ Currently working on **bold**
 - [ ] test cone detection
 - [ ] implement cone detector and descriptor
 - [ ] implement data fusion in orbslam
-- [ ] test the results
+- [ ] test on the car
 
 ----
 # Additional Directions
@@ -81,11 +81,28 @@ Currently working on **bold**
   - [ ] sensors
   - [ ] control
 
-## LIDAR SLAM
+## LIDAR Setup
+- [x] install ROS velodyne drivers
+- [x] test and store data
+- [ ] control LIDAR speed from ROS, see [here](http://wiki.ros.org/velodyne_driver)
+- [ ] filter LIDAR by FOV and distance, search for ring information, see [here](http://wiki.ros.org/velodyne_pointcloud)
+- [ ] **LIDAR-camera calibration**
+  - [x]  [lidar_camera_calibration](http://wiki.ros.org/lidar_camera_calibration) doesn't compile, todo: debug
+  - [ ] try [this](https://github.com/agarwa65/lidar_camera_calibration)
+- [ ] fusion with camera
+
+## LIDAR Cone Detection
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
 - [x] add node to ROS 
 - [X] ground removal
 - [X] cone segmentation and clustering
+- [ ] cone tracking
+  - probably redundant
+- [ ] additional filtering
+- [ ] color from intensity
+- [ ] color from camera
+
+## LIDAR SLAM
 - [ ] **test off the shelf LIDAR SLAM solutions**
   - [x] [loam_velodyne](https://github.com/laboshinl/loam_velodyne) - not good enough for tracking cones
   - [x] [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam) - doesn't compile
@@ -93,15 +110,9 @@ Currently working on **bold**
   - [ ] [mrpt](https://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/)
   - [ ] [gmapping](http://wiki.ros.org/gmapping)
   - [ ] [hector_mapping](http://wiki.ros.org/hector_mapping)
-- [ ] cone tracking
-  - probably redundant 
-- [ ] **LIDAR landmark based SLAM**
-- [ ] control LIDAR speed from ROS, see [here](http://wiki.ros.org/velodyne_driver)
-- [ ] filter LIDAR by FOV and distance, search for ring information, see [here](http://wiki.ros.org/velodyne_pointcloud)
-- [ ] **LIDAR-camera calibration**
-  - [x]  [lidar_camera_calibration](http://wiki.ros.org/lidar_camera_calibration) doesn't compile, todo: debug
-  - [ ] try [this](https://github.com/agarwa65/lidar_camera_calibration)
-- [ ] fusion with camera
+- [ ] LIDAR landmark based SLAM
+  - [ ] explore directions
+
 
 ## Model Predictive Control
 - [ ] explore different options:
