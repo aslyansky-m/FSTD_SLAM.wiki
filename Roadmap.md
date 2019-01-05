@@ -32,10 +32,10 @@ Currently working on **bold**
   - [x] bugfixes - doesn't compile
   - [x] compile
   - [x] test ROS node on provided data - works fine
+- [x] conclusion: **continue working with servo**
 
 ## Visual SLAM System
-- [ ] **continue working with servo**
-- [ ] integrate with the main system
+- [ ] integrate servo with the main system
 - [ ] calibrate our cameras and IMU
 - [ ] test on our data
 - [ ] performance optimization
