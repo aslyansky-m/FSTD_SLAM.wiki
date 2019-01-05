@@ -47,7 +47,7 @@ Currently working on **bold**
 - [ ] test the results
 
 ----
-# Additional
+# Additional Directions
 
 ## System
 - [ ] define ROS node topology
