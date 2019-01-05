@@ -47,6 +47,9 @@ Currently working on **bold**
 - [ ] add to the main system
 - [ ] performance optimization
   - [ ] integrate with [orbslam2-gpu](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
+  - [ ] add [binary vocabulary](https://github.com/raulmur/ORB_SLAM2/pull/21)
+  - [ ] remove GUI
+- [ ] publish points and poses to ROS
 
 ## LIDAR SLAM
 - [x] test the [data](https://github.com/aslyansky-m/FSTD_SLAM/wiki/Datasets)
