@@ -117,9 +117,9 @@ Currently working on **bold**
 - [x] conclusion: general-purpose LIDAR SLAM is not good enough
 
 ## **LIDAR Landmark Based SLAM**
-  - [ ] explore directions
-  - [ ] Kalman Filter vs Graph Optimization
-  - [ ] [g2o](https://github.com/RainerKuemmerle/g2o) vs [gtsam](https://bitbucket.org/gtborg/gtsam)
+ - [ ] explore directions
+   - [ ] Kalman Filter vs Graph Optimization
+   - [ ] [g2o](https://github.com/RainerKuemmerle/g2o) vs [gtsam](https://bitbucket.org/gtborg/gtsam)
 
 ## Model Predictive Control
 - [ ] explore different options:
