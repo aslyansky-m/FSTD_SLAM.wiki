@@ -4,20 +4,21 @@ Currently working on **bold**
 # Current Focus
 
 ## Visual Cone Detection
- - [ ] setup [AirSim](https://github.com/FSTDriverless/AirSim)
- - [ ] add cones position information
- - [ ] dataset generation pipeline
- - [ ] augmentation
-   - [ ] noise 
-   - [ ] low light
-   - [ ] weather
- - [ ] generate dataset
- - [ ] train [YOLOv3-tiny](https://github.com/ultralytics/yolov3)
-   - see [here](https://github.com/jacksonxliu/YOLOv3-tiny-custom-object-detection)
- - [ ] test inference
- - [ ] test inference performance on Xavier
- - [ ] annotate real data
- - [ ] retrain the network
+- [ ] setup [AirSim](https://github.com/FSTDriverless/AirSim)
+- [ ] add cones position information
+- [ ] dataset generation pipeline
+- [ ] augmentation
+  - [ ] noise 
+  - [ ] low light
+  - [ ] weather
+- [ ] generate dataset
+- [ ] train [YOLOv3-tiny](https://github.com/ultralytics/yolov3)
+  - see [here](https://github.com/jacksonxliu/YOLOv3-tiny-custom-object-detection)
+- [ ] test inference
+- [ ] test inference performance on Xavier
+- [ ] annotate real data
+- [ ] retrain the network
+- [ ] test in real-world
 
 ## Visual SLAM Exploration
 - [x] test [orbslam 2](https://github.com/raulmur/ORB_SLAM2.git)
